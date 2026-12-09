@@ -1,6 +1,6 @@
 {
   "schema": "energy-dashboard.data.v2",
-  "asOf": "2026-12-08T05:16:16.150Z",
+  "asOf": "2026-12-09T01:58:11.170Z",
   "kind": "mixed",
   "description": "Public series are rewritten by scripts/refresh-data.mjs. manual series are not on an automatic feed and are not backfilled.",
   "historyFrom": "2025-10-01",
@@ -8,8 +8,8 @@
     "automatic": true,
     "source": "ECB via Frankfurter",
     "sourceUrl": "https://api.frankfurter.dev/v1/latest?from=EUR&to=USD",
-    "date": "2026-12-07",
-    "rate": 1.0865
+    "date": "2026-12-08",
+    "rate": 1.0846
   },
   "storage": {
     "automatic": true,
@@ -17,42 +17,42 @@
     "reasonDirect": "agsi.gie.eu returns access denied without an x-key. This block is the Voltstack public CSV, whose source column attributes GIE AGSI+. The script does not call AGSI and does not invent earlier gas days.",
     "source": "GIE AGSI+ via Voltstack EU Gas Storage Map",
     "sourceUrl": "https://voltstack.energy/gas-storage-map/countries.csv",
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-06",
     "eu": {
-      "fillPct": 60.25,
-      "twh": 682.293,
+      "fillPct": 60.79,
+      "twh": 688.382,
       "workingTwh": 1132.362,
       "status": "measured"
     },
     "countries": [
       {
         "code": "DE",
-        "fillPct": 46.91,
-        "twh": 116.037,
+        "fillPct": 47.44,
+        "twh": 117.343,
         "status": "measured"
       },
       {
         "code": "FR",
-        "fillPct": 58.58,
-        "twh": 72.562,
+        "fillPct": 59.56,
+        "twh": 73.779,
         "status": "measured"
       },
       {
         "code": "IT",
-        "fillPct": 78.57,
-        "twh": 159.836,
+        "fillPct": 79,
+        "twh": 160.705,
         "status": "measured"
       },
       {
         "code": "NL",
-        "fillPct": 51.4,
-        "twh": 74.04,
+        "fillPct": 51.81,
+        "twh": 74.623,
         "status": "measured"
       },
       {
         "code": "AT",
-        "fillPct": 55.65,
-        "twh": 55.809,
+        "fillPct": 56.18,
+        "twh": 56.332,
         "status": "measured"
       }
     ]
@@ -65,7 +65,7 @@
     "place": "Near Rotterdam, 51.92N 4.48E",
     "note": "Northwest Europe temperature and HDD proxy from Open-Meteo historical weather. Base 18°C. Not an ECMWF operational forecast.",
     "baseC": 18,
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "months": [
       {
         "d": "2025-10",
@@ -181,11 +181,11 @@
       },
       {
         "d": "2026-12",
-        "meanC": 6.7,
-        "hdd": 79,
-        "days": 7,
+        "meanC": 6.3,
+        "hdd": 93,
+        "days": 8,
         "partial": true,
-        "through": "2026-12-07"
+        "through": "2026-12-08"
       }
     ]
   },
@@ -8130,9 +8130,9 @@
   "seed": {
     "ttf": 71.2,
     "hh": 3.14,
-    "eurusd": 1.0865,
+    "eurusd": 1.0846,
     "freight": 25500,
-    "storagePct": 60.25,
+    "storagePct": 60.79,
     "hddDevPct": 0,
     "utilPct": 97.8,
     "padd1": 25573,
