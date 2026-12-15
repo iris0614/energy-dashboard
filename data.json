@@ -1,6 +1,6 @@
 {
   "schema": "energy-dashboard.data.v2",
-  "asOf": "2026-12-12T08:18:33.924Z",
+  "asOf": "2026-12-15T12:53:15.000Z",
   "kind": "mixed",
   "description": "Public series are rewritten by scripts/refresh-data.mjs. manual series are not on an automatic feed and are not backfilled.",
   "historyFrom": "2025-10-01",
@@ -8,8 +8,8 @@
     "automatic": true,
     "source": "ECB via Frankfurter",
     "sourceUrl": "https://api.frankfurter.dev/v1/latest?from=EUR&to=USD",
-    "date": "2026-12-11",
-    "rate": 1.082
+    "date": "2026-12-14",
+    "rate": 1.0754
   },
   "storage": {
     "automatic": true,
@@ -65,7 +65,7 @@
     "place": "Near Rotterdam, 51.92N 4.48E",
     "note": "Northwest Europe temperature and HDD proxy from Open-Meteo historical weather. Base 18°C. Not an ECMWF operational forecast.",
     "baseC": 18,
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-14",
     "months": [
       {
         "d": "2025-10",
@@ -181,11 +181,11 @@
       },
       {
         "d": "2026-12",
-        "meanC": 6.8,
-        "hdd": 123,
-        "days": 11,
+        "meanC": 7,
+        "hdd": 154,
+        "days": 14,
         "partial": true,
-        "through": "2026-12-11"
+        "through": "2026-12-14"
       }
     ]
   },
@@ -8262,7 +8262,7 @@
   "seed": {
     "ttf": 71.2,
     "hh": 3.09,
-    "eurusd": 1.082,
+    "eurusd": 1.0754,
     "freight": 25500,
     "storagePct": 58.43,
     "hddDevPct": 0,
