@@ -1,6 +1,6 @@
 {
   "schema": "energy-dashboard.data.v2",
-  "asOf": "2026-12-22T21:36:33.355Z",
+  "asOf": "2026-12-23T21:25:41.940Z",
   "kind": "mixed",
   "description": "Public series are rewritten by scripts/refresh-data.mjs. manual series are not on an automatic feed and are not backfilled.",
   "historyFrom": "2025-10-01",
@@ -8,8 +8,8 @@
     "automatic": true,
     "source": "ECB via Frankfurter",
     "sourceUrl": "https://api.frankfurter.dev/v1/latest?from=EUR&to=USD",
-    "date": "2026-12-22",
-    "rate": 1.069
+    "date": "2026-12-23",
+    "rate": 1.0678
   },
   "storage": {
     "automatic": true,
@@ -17,42 +17,42 @@
     "reasonDirect": "agsi.gie.eu returns access denied without an x-key. This block is the Voltstack public CSV, whose source column attributes GIE AGSI+. The script does not call AGSI and does not invent earlier gas days.",
     "source": "GIE AGSI+ via Voltstack EU Gas Storage Map",
     "sourceUrl": "https://voltstack.energy/gas-storage-map/countries.csv",
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-21",
     "eu": {
-      "fillPct": 55.54,
-      "twh": 628.909,
+      "fillPct": 55.24,
+      "twh": 625.491,
       "workingTwh": 1132.362,
       "status": "measured"
     },
     "countries": [
       {
         "code": "DE",
-        "fillPct": 44.6,
-        "twh": 110.315,
+        "fillPct": 44.41,
+        "twh": 109.856,
         "status": "measured"
       },
       {
         "code": "FR",
-        "fillPct": 52.08,
-        "twh": 64.52,
+        "fillPct": 51.57,
+        "twh": 63.878,
         "status": "measured"
       },
       {
         "code": "IT",
-        "fillPct": 72.15,
-        "twh": 146.777,
+        "fillPct": 71.71,
+        "twh": 145.884,
         "status": "measured"
       },
       {
         "code": "NL",
-        "fillPct": 47.15,
-        "twh": 67.92,
+        "fillPct": 46.73,
+        "twh": 67.311,
         "status": "measured"
       },
       {
         "code": "AT",
-        "fillPct": 51.85,
-        "twh": 51.99,
+        "fillPct": 51.77,
+        "twh": 51.913,
         "status": "measured"
       }
     ]
@@ -65,7 +65,7 @@
     "place": "Near Rotterdam, 51.92N 4.48E",
     "note": "Northwest Europe temperature and HDD proxy from Open-Meteo historical weather. Base 18°C. Not an ECMWF operational forecast.",
     "baseC": 18,
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "months": [
       {
         "d": "2025-10",
@@ -182,10 +182,10 @@
       {
         "d": "2026-12",
         "meanC": 7.4,
-        "hdd": 222,
-        "days": 21,
+        "hdd": 232,
+        "days": 22,
         "partial": true,
-        "through": "2026-12-21"
+        "through": "2026-12-22"
       }
     ]
   },
@@ -196,8 +196,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
       "unit": "USD/MMBtu",
-      "asOf": "2026-12-15",
-      "latest": 3.29,
+      "asOf": "2026-12-22",
+      "latest": 2.7,
       "points": [
         {
           "d": "2025-10-01",
@@ -1398,6 +1398,26 @@
         {
           "d": "2026-12-15",
           "v": 3.29
+        },
+        {
+          "d": "2026-12-16",
+          "v": 3.55
+        },
+        {
+          "d": "2026-12-17",
+          "v": 3.26
+        },
+        {
+          "d": "2026-12-18",
+          "v": 3.22
+        },
+        {
+          "d": "2026-12-21",
+          "v": 2.99
+        },
+        {
+          "d": "2026-12-22",
+          "v": 2.7
         }
       ]
     },
@@ -1407,8 +1427,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/rwtcD.htm",
       "unit": "USD/bbl",
-      "asOf": "2026-12-15",
-      "latest": 77.73,
+      "asOf": "2026-12-22",
+      "latest": 86.64,
       "points": [
         {
           "d": "2025-10-01",
@@ -2617,6 +2637,26 @@
         {
           "d": "2026-12-15",
           "v": 77.73
+        },
+        {
+          "d": "2026-12-16",
+          "v": 80.1
+        },
+        {
+          "d": "2026-12-17",
+          "v": 83.67
+        },
+        {
+          "d": "2026-12-18",
+          "v": 83.67
+        },
+        {
+          "d": "2026-12-21",
+          "v": 84.47
+        },
+        {
+          "d": "2026-12-22",
+          "v": 86.64
         }
       ]
     },
@@ -2626,8 +2666,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/rbrteD.htm",
       "unit": "USD/bbl",
-      "asOf": "2026-12-15",
-      "latest": 83.33,
+      "asOf": "2026-12-22",
+      "latest": 93.05,
       "points": [
         {
           "d": "2025-10-01",
@@ -3856,6 +3896,26 @@
         {
           "d": "2026-12-15",
           "v": 83.33
+        },
+        {
+          "d": "2026-12-16",
+          "v": 85.39
+        },
+        {
+          "d": "2026-12-17",
+          "v": 92.59
+        },
+        {
+          "d": "2026-12-18",
+          "v": 90.39
+        },
+        {
+          "d": "2026-12-21",
+          "v": 92.01
+        },
+        {
+          "d": "2026-12-22",
+          "v": 93.05
         }
       ]
     },
@@ -3865,8 +3925,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WPULEUS3&f=W",
       "unit": "percent",
-      "asOf": "2026-12-11",
-      "latest": 96.9,
+      "asOf": "2026-12-18",
+      "latest": 98.2,
       "points": [
         {
           "d": "2025-10-03",
@@ -4119,6 +4179,10 @@
         {
           "d": "2026-12-11",
           "v": 96.9
+        },
+        {
+          "d": "2026-12-18",
+          "v": 98.2
         }
       ]
     },
@@ -4128,8 +4192,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTUS1&f=W",
       "unit": "thousand barrels",
-      "asOf": "2026-12-11",
-      "latest": 113340,
+      "asOf": "2026-12-18",
+      "latest": 115001,
       "points": [
         {
           "d": "2025-10-03",
@@ -4382,6 +4446,10 @@
         {
           "d": "2026-12-11",
           "v": 113340
+        },
+        {
+          "d": "2026-12-18",
+          "v": 115001
         }
       ]
     },
@@ -4391,8 +4459,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WDISTP11&f=W",
       "unit": "thousand barrels",
-      "asOf": "2026-12-11",
-      "latest": 26308,
+      "asOf": "2026-12-18",
+      "latest": 27488,
       "points": [
         {
           "d": "2025-10-03",
@@ -4645,6 +4713,10 @@
         {
           "d": "2026-12-11",
           "v": 26308
+        },
+        {
+          "d": "2026-12-18",
+          "v": 27488
         }
       ]
     },
@@ -4654,8 +4726,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/eer_epd2dxl0_pf4_y35ny_dpgD.htm",
       "unit": "USD/gal",
-      "asOf": "2026-12-15",
-      "latest": 3.163,
+      "asOf": "2026-12-22",
+      "latest": 3.388,
       "points": [
         {
           "d": "2025-10-01",
@@ -5864,6 +5936,26 @@
         {
           "d": "2026-12-15",
           "v": 3.163
+        },
+        {
+          "d": "2026-12-16",
+          "v": 3.288
+        },
+        {
+          "d": "2026-12-17",
+          "v": 3.319
+        },
+        {
+          "d": "2026-12-18",
+          "v": 3.319
+        },
+        {
+          "d": "2026-12-21",
+          "v": 3.334
+        },
+        {
+          "d": "2026-12-22",
+          "v": 3.388
         }
       ]
     },
@@ -5873,8 +5965,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPD2DXL0_PF4_RGC_DPG&f=D",
       "unit": "USD/gal",
-      "asOf": "2026-12-15",
-      "latest": 2.968,
+      "asOf": "2026-12-22",
+      "latest": 3.213,
       "points": [
         {
           "d": "2025-10-01",
@@ -7083,6 +7175,26 @@
         {
           "d": "2026-12-15",
           "v": 2.968
+        },
+        {
+          "d": "2026-12-16",
+          "v": 3.118
+        },
+        {
+          "d": "2026-12-17",
+          "v": 3.199
+        },
+        {
+          "d": "2026-12-18",
+          "v": 3.159
+        },
+        {
+          "d": "2026-12-21",
+          "v": 3.179
+        },
+        {
+          "d": "2026-12-22",
+          "v": 3.213
         }
       ]
     },
@@ -7092,8 +7204,8 @@
       "source": "EIA",
       "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EER_EPD2F_PF4_Y35NY_DPG&f=D",
       "unit": "USD/gal",
-      "asOf": "2026-12-15",
-      "latest": 3.051,
+      "asOf": "2026-12-22",
+      "latest": 3.33,
       "points": [
         {
           "d": "2025-10-01",
@@ -8302,6 +8414,26 @@
         {
           "d": "2026-12-15",
           "v": 3.051
+        },
+        {
+          "d": "2026-12-16",
+          "v": 3.176
+        },
+        {
+          "d": "2026-12-17",
+          "v": 3.257
+        },
+        {
+          "d": "2026-12-18",
+          "v": 3.257
+        },
+        {
+          "d": "2026-12-21",
+          "v": 3.276
+        },
+        {
+          "d": "2026-12-22",
+          "v": 3.33
         }
       ]
     }
@@ -8393,18 +8525,18 @@
   },
   "seed": {
     "ttf": 71.2,
-    "hh": 3.29,
-    "eurusd": 1.069,
+    "hh": 2.7,
+    "eurusd": 1.0678,
     "freight": 25500,
-    "storagePct": 55.54,
+    "storagePct": 55.24,
     "hddDevPct": 0,
-    "utilPct": 96.9,
-    "padd1": 26308,
-    "brent": 83.33,
-    "wti": 77.73,
-    "nyh": 3.163,
-    "usgc": 2.968,
-    "ho": 3.051,
+    "utilPct": 98.2,
+    "padd1": 27488,
+    "brent": 93.05,
+    "wti": 86.64,
+    "nyh": 3.388,
+    "usgc": 3.213,
+    "ho": 3.33,
     "ara": 780,
     "roundTripDays": 24,
     "ladenDays": 13,
