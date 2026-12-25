@@ -1,6 +1,6 @@
 {
   "schema": "energy-dashboard.data.v2",
-  "asOf": "2026-12-24T21:22:19.833Z",
+  "asOf": "2026-12-25T21:24:23.800Z",
   "kind": "mixed",
   "description": "Public series are rewritten by scripts/refresh-data.mjs. manual series are not on an automatic feed and are not backfilled.",
   "historyFrom": "2025-10-01",
@@ -17,42 +17,42 @@
     "reasonDirect": "agsi.gie.eu returns access denied without an x-key. This block is the Voltstack public CSV, whose source column attributes GIE AGSI+. The script does not call AGSI and does not invent earlier gas days.",
     "source": "GIE AGSI+ via Voltstack EU Gas Storage Map",
     "sourceUrl": "https://voltstack.energy/gas-storage-map/countries.csv",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "eu": {
-      "fillPct": 54.95,
-      "twh": 622.206,
+      "fillPct": 54.78,
+      "twh": 620.282,
       "workingTwh": 1132.362,
       "status": "measured"
     },
     "countries": [
       {
         "code": "DE",
-        "fillPct": 44.26,
-        "twh": 109.469,
+        "fillPct": 44.3,
+        "twh": 109.579,
         "status": "measured"
       },
       {
         "code": "FR",
-        "fillPct": 51.07,
-        "twh": 63.27,
+        "fillPct": 50.7,
+        "twh": 62.812,
         "status": "measured"
       },
       {
         "code": "IT",
-        "fillPct": 71.27,
-        "twh": 144.973,
+        "fillPct": 70.88,
+        "twh": 144.185,
         "status": "measured"
       },
       {
         "code": "NL",
-        "fillPct": 46.32,
-        "twh": 66.723,
+        "fillPct": 46.09,
+        "twh": 66.394,
         "status": "measured"
       },
       {
         "code": "AT",
-        "fillPct": 51.64,
-        "twh": 51.789,
+        "fillPct": 51.71,
+        "twh": 51.849,
         "status": "measured"
       }
     ]
@@ -65,7 +65,7 @@
     "place": "Near Rotterdam, 51.92N 4.48E",
     "note": "Northwest Europe temperature and HDD proxy from Open-Meteo historical weather. Base 18°C. Not an ECMWF operational forecast.",
     "baseC": 18,
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-24",
     "months": [
       {
         "d": "2025-10",
@@ -181,11 +181,11 @@
       },
       {
         "d": "2026-12",
-        "meanC": 7.5,
-        "hdd": 242,
-        "days": 23,
+        "meanC": 7.6,
+        "hdd": 249,
+        "days": 24,
         "partial": true,
-        "through": "2026-12-23"
+        "through": "2026-12-24"
       }
     ]
   },
@@ -8528,7 +8528,7 @@
     "hh": 2.7,
     "eurusd": 1.0695,
     "freight": 25500,
-    "storagePct": 54.95,
+    "storagePct": 54.78,
     "hddDevPct": 0,
     "utilPct": 98.2,
     "padd1": 27488,
