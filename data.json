@@ -1,6 +1,6 @@
 {
   "schema": "energy-dashboard.data.v2",
-  "asOf": "2026-12-29T00:42:04.479Z",
+  "asOf": "2026-12-29T22:17:58.724Z",
   "kind": "mixed",
   "description": "Public series are rewritten by scripts/refresh-data.mjs. manual series are not on an automatic feed and are not backfilled.",
   "historyFrom": "2025-10-01",
@@ -8,8 +8,8 @@
     "automatic": true,
     "source": "ECB via Frankfurter",
     "sourceUrl": "https://api.frankfurter.dev/v1/latest?from=EUR&to=USD",
-    "date": "2026-12-28",
-    "rate": 1.0677
+    "date": "2026-12-29",
+    "rate": 1.0662
   },
   "storage": {
     "automatic": true,
@@ -17,42 +17,42 @@
     "reasonDirect": "agsi.gie.eu returns access denied without an x-key. This block is the Voltstack public CSV, whose source column attributes GIE AGSI+. The script does not call AGSI and does not invent earlier gas days.",
     "source": "GIE AGSI+ via Voltstack EU Gas Storage Map",
     "sourceUrl": "https://voltstack.energy/gas-storage-map/countries.csv",
-    "asOf": "2026-12-27",
+    "asOf": "2026-12-28",
     "eu": {
-      "fillPct": 54.78,
-      "twh": 620.255,
+      "fillPct": 54.68,
+      "twh": 619.138,
       "workingTwh": 1132.362,
       "status": "measured"
     },
     "countries": [
       {
         "code": "DE",
-        "fillPct": 45.71,
-        "twh": 113.07,
+        "fillPct": 45.91,
+        "twh": 113.553,
         "status": "measured"
       },
       {
         "code": "FR",
-        "fillPct": 50.44,
-        "twh": 62.483,
+        "fillPct": 50.39,
+        "twh": 62.421,
         "status": "measured"
       },
       {
         "code": "IT",
-        "fillPct": 69.8,
-        "twh": 141.993,
+        "fillPct": 69.33,
+        "twh": 141.035,
         "status": "measured"
       },
       {
         "code": "NL",
-        "fillPct": 45.46,
-        "twh": 65.48,
+        "fillPct": 45.24,
+        "twh": 65.172,
         "status": "measured"
       },
       {
         "code": "AT",
-        "fillPct": 53.38,
-        "twh": 53.533,
+        "fillPct": 53.61,
+        "twh": 53.758,
         "status": "measured"
       }
     ]
@@ -8526,9 +8526,9 @@
   "seed": {
     "ttf": 71.2,
     "hh": 2.7,
-    "eurusd": 1.0677,
+    "eurusd": 1.0662,
     "freight": 25500,
-    "storagePct": 54.78,
+    "storagePct": 54.68,
     "hddDevPct": 0,
     "utilPct": 98.2,
     "padd1": 27488,
